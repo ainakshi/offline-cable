@@ -192,7 +192,7 @@ This project was developed collaboratively by a team of five members.
 
 | Team Member | Contribution |
 |---|---|
-| **Ainakshi** | Frontend development, UI/UX, dashboard layout, task interactions, and module integration |
+| **Ainakshi Mishra** | Frontend development, UI/UX, dashboard layout, task interactions, and module integration |
 | **Aditi Gupta** | IndexedDB integration and local task storage |
 | **Agrim Sharma** | Synchronization queue implementation |
 | **Abhinav Chauhan** | Conflict detection and resolution |
