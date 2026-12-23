@@ -271,6 +271,24 @@ const handleOperationProcessed = async (operation) => {
           </button>
         </div>
 
+        <footer className="summary">
+        <div>
+          <strong>{syncedCount}</strong>
+          <span>Synced</span>
+        </div>
+
+        <div>
+          <strong>{pendingCount}</strong>
+          <span>Pending</span>
+        </div>
+
+        <div>
+          <strong>{conflictCount}</strong>
+          <span>Conflict</span>
+        </div>
+        <SyncStatus onOperationProcessed={handleOperationProcessed} />
+      </footer>
+
         {error && <p className="error-message">{error}</p>}
 
         {showForm && (
@@ -346,24 +364,6 @@ const handleOperationProcessed = async (operation) => {
         </div>
         <ConflictDemo />
       </main>
-
-      <footer className="summary">
-        <div>
-          <strong>{syncedCount}</strong>
-          <span>Synced</span>
-        </div>
-
-        <div>
-          <strong>{pendingCount}</strong>
-          <span>Pending</span>
-        </div>
-
-        <div>
-          <strong>{conflictCount}</strong>
-          <span>Conflict</span>
-        </div>
-        <SyncStatus onOperationProcessed={handleOperationProcessed} />
-      </footer>
     </div>
   );
 }

@@ -1,66 +1,176 @@
 
+/* CONFLICT RESOLUTION PANEL */
+
 .conflict-demo {
-  margin: 35px auto;
-  padding: 24px;
-  max-width: 1000px;
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: none;
+  margin: 34px auto 0;
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #e8eaf1;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(32, 43, 80, 0.045);
 }
 
 .conflict-demo h2 {
-  margin-bottom: 20px;
-  color: #1e293b;
+  margin: 0 0 12px;
+  color: #202b50;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.4px;
 }
 
 .conflict-demo .conflict-status {
-  color: #dc2626;
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: #fff0f0;
+  color: #c84c4c;
+  font-size: 12px;
+  font-weight: 700;
 }
 
+/* DEVICE COMPARISON */
+
 .conflict-demo .device-container {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
 }
 
 .conflict-demo .device-card {
-  flex: 1;
-  min-width: 250px;
-  padding: 20px;
-  border: 1px solid #d1d5db;
-  border-radius: 10px;
-  background: #f8fafc;
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid #e5e8f0;
+  border-radius: 12px;
+  background: #f9faff;
+  transition: 0.2s ease;
 }
 
-.conflict-demo button {
-  padding: 9px 14px;
-  margin-top: 8px;
-  border: none;
-  border-radius: 6px;
-  background: #2563eb;
-  color: white;
+.conflict-demo .device-card:first-child {
+  border-top: 3px solid #7779e7;
+}
+
+.conflict-demo .device-card:last-child {
+  border-top: 3px solid #e5a333;
+}
+
+.conflict-demo .device-card:hover {
+  box-shadow: 0 5px 15px rgba(32, 43, 80, 0.06);
+  transform: translateY(-2px);
+}
+
+.conflict-demo .device-card h3 {
+  margin: 0 0 16px;
+  color: #263250;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.conflict-demo .device-card p {
+  margin: 10px 0;
+  color: #69748b;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* RESOLUTION OPTIONS */
+
+.conflict-demo .resolution-options {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f5;
+}
+
+.conflict-demo .resolution-options h3 {
+  margin: 0 0 13px;
+  color: #303b62;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.conflict-demo .resolution-options button {
+  margin: 0 9px 8px 0;
+  padding: 11px 17px;
+  border: 1px solid #dfe1f8;
+  border-radius: 8px;
+  background: #f1f1ff;
+  color: #5356c9;
+  font-size: 12px;
+  font-weight: 700;
   cursor: pointer;
+  transition: 0.2s ease;
 }
 
-.conflict-demo button:hover {
-  background: #1d4ed8;
+.conflict-demo .resolution-options button:hover {
+  background: #5356c9;
+  border-color: #5356c9;
+  color: white;
+  transform: translateY(-1px);
 }
+
+/* RESOLVED TASK */
 
 .conflict-demo .resolved-task {
-  margin-top: 25px;
+  margin-top: 22px;
   padding: 20px;
-  border: 2px solid #16a34a;
-  border-radius: 10px;
-  background: #f0fdf4;
+  border: 1px solid #ccebd8;
+  border-left: 4px solid #36a269;
+  border-radius: 11px;
+  background: #f0faf4;
 }
+
+.conflict-demo .resolved-task h3 {
+  margin: 0 0 12px;
+  color: #26764b;
+  font-size: 15px;
+}
+
+.conflict-demo .resolved-task p {
+  margin: 8px 0;
+  color: #426b53;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
 
 @media (max-width: 600px) {
   .conflict-demo {
-    padding: 15px;
+    padding: 19px;
   }
 
   .conflict-demo .device-container {
-    flex-direction: column;
+    grid-template-columns: 1fr;
   }
+
+  .conflict-demo .resolution-options button {
+    margin-right: 5px;
+    padding: 10px 12px;
+  }
+}
+.resolution-options button {
+  background: #f0efff;
+  color: #514fc5;
+  border: 1px solid #e0defb;
+  padding: 11px 18px;
+  margin-right: 8px;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.resolution-options button:hover {
+  background: #dedcff;
+}
+
+.resolution-options button.active {
+  background: #5956cf;
+  color: white;
+  border-color: #5956cf;
+  box-shadow: 0 4px 10px rgba(89, 86, 207, 0.2);
 }

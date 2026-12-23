@@ -59,15 +59,24 @@ function ConflictDemo() {
         <div className="resolution-options">
           <h3>Choose Resolution Strategy</h3>
 
-          <button onClick={() => handleResolve("LOCAL")}>
+          <button
+            className={strategy === "LOCAL" ? "active" : ""}
+            onClick={() => handleResolve("LOCAL")}
+          >
             Choose A
           </button>
 
-          <button onClick={() => handleResolve("REMOTE")}>
+          <button
+            className={strategy === "REMOTE" ? "active" : ""}
+            onClick={() => handleResolve("REMOTE")}
+          >
             Choose B
           </button>
 
-          <button onClick={() => handleResolve("LAST_WRITE_WINS")}>
+          <button
+            className={strategy === "LAST_WRITE_WINS" ? "active" : ""}
+            onClick={() => handleResolve("LAST_WRITE_WINS")}
+          >
             Last Write Wins
           </button>
         </div>
